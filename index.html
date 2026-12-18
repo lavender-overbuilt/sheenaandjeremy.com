@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sheena &amp; Jeremy</title>
+  <meta name="description" content="The home page of Sheena and Jeremy.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="band"></div>
+
+    <header class="site-header">
+      <h1 class="site-title"><a href="./">Sheena &amp; Jeremy</a></h1>
+      <nav class="nav">
+        <a href="./" aria-current="page">Home</a>
+        <a href="https://jeremysmith.com">jeremysmith.com</a>
+      </nav>
+    </header>
+
+    <main class="main welcome">
+      <h2>Welcome</h2>
+      <p>This is the home page of Sheena and Jeremy. More is coming soon.</p>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Sheena &amp; Jeremy</p>
+    </footer>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
