@@ -126,3 +126,28 @@ a:hover { color: var(--title); }
 }
 
 .welcome { max-width: 680px; margin: 0 auto; text-align: center; }
+
+/* Wedding site pages, rebuilt from the 2009-2010 archive. */
+.wedding { max-width: 900px; margin: 0 auto; }
+.wedding .tagline { font-size: 1.15rem; color: var(--muted); margin-top: -0.25rem; }
+.archive-note { color: var(--muted); font-style: italic; font-size: 0.9rem; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.big-links { padding-left: 1.2rem; font-size: 1.1rem; }
+.big-links li { margin-bottom: 0.6rem; }
+.event { margin: 0 0 0.75rem; }
+.pic { margin: 1rem 0; text-align: center; }
+.pic img, .photo { max-width: 100%; height: auto; border: 1px solid var(--rule); }
+.pic.right { float: right; margin: 0 0 1rem 1.5rem; max-width: 45%; }
+.pic.left { float: left; margin: 0 1.25rem 0.75rem 0; max-width: 40%; }
+.hotel { overflow: hidden; padding-bottom: 1rem; border-bottom: 1px solid var(--rule); margin-bottom: 1rem; }
+.hotel h3 { margin-top: 0; }
+.invite { font-size: 0.95rem; line-height: 1.8; }
+.things dt { font-weight: bold; margin-top: 0.9rem; }
+.things dd { margin: 0.2rem 0 0; }
+.back { clear: both; margin-top: 2rem; }
+.footer p { margin: 0.25rem 0; }
+
+@media (max-width: 720px) {
+  .two-col { grid-template-columns: 1fr; gap: 0; }
+  .pic.right, .pic.left { float: none; margin: 1rem auto; max-width: 100%; }
+}
